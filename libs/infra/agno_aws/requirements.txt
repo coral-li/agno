@@ -16,5 +16,5 @@ s3transfer==0.10.4
     # via boto3
 six==1.17.0
     # via python-dateutil
-urllib3==2.3.0
+urllib3==2.8.0
     # via botocore
