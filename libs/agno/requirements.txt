@@ -4,7 +4,7 @@ annotated-types==0.7.0
     # via pydantic
 anyio==4.7.0
     # via httpx
-certifi==2024.12.14
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
