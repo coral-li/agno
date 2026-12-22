@@ -46,7 +46,7 @@ python-dotenv==1.0.1
     # via
     #   agno (libs/agno/pyproject.toml)
     #   pydantic-settings
-python-multipart==0.0.20
+python-multipart==0.0.31
     # via agno (libs/agno/pyproject.toml)
 pyyaml==6.0.2
     # via agno (libs/agno/pyproject.toml)
