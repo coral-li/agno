@@ -42,7 +42,7 @@ pydantic-settings==2.7.1
     # via agno (libs/agno/pyproject.toml)
 pygments==2.18.0
     # via rich
-python-dotenv==1.0.1
+python-dotenv==1.2.2
     # via
     #   agno (libs/agno/pyproject.toml)
     #   pydantic-settings
